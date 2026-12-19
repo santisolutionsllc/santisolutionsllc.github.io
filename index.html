@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santi Solutions LLC — Improve Outcomes</title>
+<meta name="description" content="Santi Solutions LLC builds data-driven solutions to everyday problems, specializing in tools for Applied Behavior Analysis.">
+<link rel="icon" href="logo.png">
+<style>
+  :root {
+    --slate: #444f5a;
+    --slate-dark: #353e47;
+    --ink: #2b333b;
+    --muted: #5d6873;
+    --line: #dde3e8;
+    --soft: #f4f6f8;
+    --blue: #2f6fb0;
+    --blue-dark: #245890;
+    --blue-soft: #e8f0f8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); background: #fff; line-height: 1.6; font-size: 17px;
+  }
+  h1, h2, h3, .brand {
+    font-family: "Cooper Black", "Rockwell", "Roboto Slab", "Georgia", serif;
+    color: var(--slate);
+  }
+  a { color: var(--blue); }
+  a:hover { color: var(--blue-dark); }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+  header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .brand { font-weight: 700; font-size: 20px; text-decoration: none; }
+  nav a { margin-left: 22px; text-decoration: none; color: var(--muted); font-size: 15px; }
+  nav a:hover { color: var(--blue); }
+
+  .hero { background: var(--slate); color: #fff; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; padding: 56px 24px; }
+  .hero h1 { color: #fff; font-size: 40px; line-height: 1.18; margin: 0 0 16px; }
+  .hero p { color: #d9e0e6; font-size: 19px; margin: 0 0 28px; max-width: 520px; }
+  .hero img { width: 100%; max-width: 440px; display: block; margin: 0 auto; }
+  .btn {
+    display: inline-block; background: var(--blue); color: #fff; text-decoration: none;
+    padding: 12px 22px; border-radius: 6px; font-weight: 600; font-size: 16px;
+  }
+  .btn:hover { background: var(--blue-dark); color: #fff; }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  section.alt { background: var(--soft); }
+  section h2 { font-size: 28px; margin: 0 0 12px; }
+  .lead { color: var(--muted); max-width: 700px; margin: 0 0 30px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card { border: 1px solid var(--line); border-top: 3px solid var(--blue); border-radius: 8px; padding: 22px; background: #fff; }
+  .card h3 { margin: 0 0 8px; font-size: 19px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  .products { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .product { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+  .product h3 { font-size: 22px; margin: 6px 0 10px; }
+  .product p { color: var(--muted); margin: 0 0 12px; }
+  .tag {
+    display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--blue);
+    background: var(--blue-soft); border-radius: 20px; padding: 3px 12px;
+  }
+  .note { font-size: 14px; color: var(--muted); margin: 0; }
+
+  .founder { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: center; }
+  .founder .photo { width: 100%; max-width: 260px; border-radius: 50%; display: block; margin: 0 auto; border: 4px solid #fff; box-shadow: 0 0 0 3px var(--slate); }
+  .founder .label { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); font-weight: 700; }
+
+  .contact p { margin: 0 0 8px; }
+
+  footer { background: var(--slate-dark); color: #c9d1d8; padding: 30px 0 40px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #c9d1d8; }
+
+  @media (max-width: 800px) {
+    .hero .wrap, .products, .founder { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 31px; }
+    .hero img { max-width: 300px; }
+    nav a { margin-left: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">Santi Solutions LLC</a>
+    <nav>
+      <a href="/#about">About</a>
+      <a href="/#bat">BAT</a>
+      <a href="/rhythm-tracker.html">Rhythm Tracker</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Data-driven solutions to everyday problems.</h1>
+      <p>Santi Solutions LLC turns everyday data into clear, practical decisions. We specialize in tools for Applied Behavior Analysis (ABA), built by a practicing Board Certified Behavior Analyst.</p>
+      <a class="btn" href="#products">See our products</a>
+    </div>
+    <img src="logo.png" alt="Santi Solutions LLC logo — Improve Outcomes">
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="lead">Most people already collect information about the things that matter to them. It just rarely turns into answers. We build software that makes that information easier to collect, easier to understand and easier to act on.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Everyday problems</h3>
+        <p>We start with real situations people face, at work and at home, and build tools around them.</p>
+      </div>
+      <div class="card">
+        <h3>Clear data</h3>
+        <p>Simple collection and clear visual summaries, so patterns and progress are easy to see.</p>
+      </div>
+      <div class="card">
+        <h3>Privacy first</h3>
+        <p>The data our users trust us with is personal. Our products are built to collect only what is needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="alt">
+  <div class="wrap">
+    <h2>Our products</h2>
+    <p class="lead">Two products are currently in development.</p>
+    <div class="products">
+      <div class="product" id="bat">
+        <span class="tag">ABA · In development</span>
+        <h3>Behavioral Analysis Tools (BAT)</h3>
+        <p>A data-analysis application for behavior analysts. BAT helps practitioners track performance across treatment phases, review progress toward goals and support data-based treatment decisions.</p>
+        <p class="note">Patent pending.</p>
+      </div>
+      <div class="product">
+        <span class="tag">Everyday life · In development</span>
+        <h3>Rhythm Tracker</h3>
+        <p>A personal app that helps people make sense of the data they already collect about their daily routines, so they can notice their own patterns over time.</p>
+        <p class="note"><a href="/rhythm-tracker.html">Learn more &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="founder">
+  <div class="wrap founder">
+    <div>
+      <img class="photo" src="founder.jpg" alt="Tiara Santi, BCBA, founder of Santi Solutions LLC">
+    </div>
+    <div>
+      <div class="label">Our specialty</div>
+      <h2>Built by a practicing BCBA</h2>
+      <p class="lead" style="margin:0 0 14px">Santi Solutions was founded by a Board Certified Behavior Analyst who works directly with clients and supervises clinicians. Our ABA tools come from that day-to-day work: data collection, supervision and treatment review, and the decisions that depend on them.</p>
+      <p style="margin:0"><strong>Tiara Santi, BCBA</strong> &mdash; Founder</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead">For product questions, partnerships or early access, email us.</p>
+    <p><strong>Email:</strong> <a href="mailto:tsanti@santisolutionsllc.com">tsanti@santisolutionsllc.com</a></p>
+    <p><strong>Location:</strong> Pennsylvania, United States</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Santi Solutions LLC. All rights reserved.</span>
+    <span><a href="/privacy.html">Privacy Policy</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
